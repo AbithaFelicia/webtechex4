@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Event Feedback Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+      background-color: #e15252;
+    }
+    form {
+      background: #7596bd;
+      padding: 25px;
+      border-radius: 12px;
+      max-width: 600px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 15px;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 6px;
+      border-radius: 6px;
+      border: 1px solid #f8ca25;
+    }
+    .inline-input {
+      display: inline-block;
+      width: auto;
+      margin-right: 10px;
+    }
+    button {
+      margin-top: 20px;
+      padding: 12px 20px;
+      background: #007bff;
+      color: rgb(40, 37, 36);
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Annual Festival Feedback Form</h2>
+
+  <form action="#" method="post">
+    
+    <!-- Name -->
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+    
+    <!-- Email -->
+    <label for="email">Email Address:</label>
+    <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+    
+    <!-- Age -->
+    <label for="age">Age:</label>
+    <input type="number" id="age" name="age" placeholder="Enter your age" min="10" max="100" required>
+    
+    <!-- Phone with Pattern Validation -->
+    <label for="phone">Phone Number:</label>
+    <input type="text" id="phone" name="phone" placeholder="10-digit number" 
+           pattern="[0-9]{10}" required>
+    
+    <!-- Rating -->
+    <label>How would you rate the event?</label>
+    <input type="radio" id="excellent" name="rating" value="Excellent" required>
+    <label for="excellent" class="inline-input">Excellent</label>
+    
+    <input type="radio" id="good" name="rating" value="Good">
+    <label for="good" class="inline-input">Good</label>
+    
+    <input type="radio" id="average" name="rating" value="Average">
+    <label for="average" class="inline-input">Average</label>
+    
+    <input type="radio" id="poor" name="rating" value="Poor">
+    <label for="poor" class="inline-input">Poor</label>
+    
+    <!-- Favorite Activities -->
+    <label>Which activities did you enjoy? (Select all that apply)</label>
+    <input type="checkbox" id="music" name="activities" value="Music">
+    <label for="music" class="inline-input">Music</label>
+    
+    <input type="checkbox" id="dance" name="activities" value="Dance">
+    <label for="dance" class="inline-input">Dance</label>
+    
+    <input type="checkbox" id="food" name="activities" value="Food Stalls">
+    <label for="food" class="inline-input">Food Stalls</label>
+    
+    <input type="checkbox" id="games" name="activities" value="Games">
+    <label for="games" class="inline-input">Games</label>
+    
+    <!-- Dropdown -->
+    <label for="source">How did you hear about this event?</label>
+    <select id="source" name="source" required>
+      <option value="">-- Select an option --</option>
+      <option value="friends">Friends/Family</option>
+      <option value="social-media">Social Media</option>
+      <option value="college">College/School</option>
+      <option value="posters">Posters/Banners</option>
+      <option value="other">Other</option>
+    </select>
+    
+    <!-- Feedback -->
+    <label for="feedback">Your Feedback/Comments:</label>
+    <textarea id="feedback" name="feedback" rows="5" 
+              placeholder="Write your suggestions here..." required></textarea>
+    
+    <!-- Submit -->
+    <button type="submit">Submit Feedback</button>
+    
+  </form>
+
+</body>
+</html>

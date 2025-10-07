@@ -1,0 +1,151 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Baloo Bhai 2', cursive;
+  color: #333;
+  background: url("kids-books-bg.jpg") no-repeat center center fixed;
+  background-size: cover; /* Full page background image */
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #ffcc00;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  z-index: 1000;
+}
+
+.logo img {
+  width: 40px;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+.logo span {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #2c3e50;
+  padding: 8px 15px;
+  border-radius: 6px;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  background: #2c3e50;
+  color: #ffcc00;
+}
+
+/* Landing Section */
+.landing {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 80px; /* to avoid navbar overlap */
+  position: relative;
+}
+
+.overlay {
+  text-align: left;
+  margin-right: 350px;
+  color: #fff;
+  text-shadow: 2px 2px 5px #000;
+}
+
+.overlay h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.overlay p {
+  font-size: 22px;
+}
+
+/* Login Box */
+.login-box {
+  position: absolute;
+  right: 80px;
+  top: 55%;
+  transform: translateY(-50%);
+  background: #fff;
+  color: #333;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  width: 280px;
+}
+
+.login-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ff6600;
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #2c3e50;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #ff6600;
+  box-shadow: 0 0 8px rgba(255,102,0,0.8);
+  outline: none;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  background: #ff6600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+  color: #fff;
+}
+
+.btn:hover {
+  background: #e65c00;
+}
